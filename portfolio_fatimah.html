@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azza.Dev</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <div class="nav-logo">Fatimah Az Zahra</div>
+  <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" onclick="closeMenu()">About</a></li>
+    <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+    <li><a href="#certs" onclick="closeMenu()">Certificate</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg-circle"></div>
+  <div class="hero-bg-dots"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Software Engineering · Open to Collaborate</div>
+    <h1 class="hero-name">
+      Halo, Aku<br>
+      <em>Fatimah</em><br>
+      Az Zahra.
+    </h1>
+    <p class="hero-sub">
+      Pelajar RPL yang membangun aplikasi desktop yang fungsional, rapi, dan berdampak nyata bagi pengguna.
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Hubungi Aku
+      </a>
+      <a href="https://github.com/Azzaww" target="_blank" class="btn btn-ghost">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.73.083-.73 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hero-card-avatar">
+        <img src="akuKyt.jpeg" alt="Foto Fatimah">
+      </div>
+      <h3>Fatimah Az Zahra</h3>
+      <p>Software Engineering Student · Desktop Developer</p>
+      <div class="hero-card-chips">
+        <span class="chip">Desktop Dev</span>
+        <span class="chip warm">LKS 2026</span>
+        <span class="chip warm">Bootcamp UBIG</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section id="about">
+  <h2 class="section-title">About me</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        Aku <strong>Fatimah Az Zahra</strong>, pelajar SMK jurusan <strong>Rekayasa Perangkat Lunak (RPL)</strong>
+        yang bersemangat di bidang <strong>Desktop Development</strong>.
+      </p>
+      <p>
+        Aku percaya bahwa software yang baik bukan hanya yang bekerja dengan benar, tapi juga yang
+        <strong>mudah digunakan</strong> dan memberikan solusi nyata. Dari sinilah passion-ku berkembang
+        — membangun aplikasi yang bermakna.
+      </p>
+      <p>
+        Pengalaman mengikuti <strong>LKS dan Bootcamp</strong> membentukku menjadi developer yang lebih
+        terstruktur, cepat belajar, dan terbiasa bekerja di bawah tekanan deadline.
+      </p>
+      <a href="mailto:fat20zahra08@gmail.com" class="btn btn-primary" style="margin-top:0.5rem;display:inline-flex;">
+        Say Hello →
+      </a>
+    </div>
+
+    <div class="timeline reveal" style="transition-delay:0.15s">
+      <div class="timeline-item">
+        <div class="tl-year">2026</div>
+        <div class="tl-title">LKS Tingkat Kota Malang</div>
+        <div class="tl-sub">Bidang IT Software Solution for Business</div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-year">2026</div>
+        <div class="tl-title">Bootcamp LKS SMK</div>
+        <div class="tl-sub">PT Universal Big Data (UBIG)</div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-year">Present</div>
+        <div class="tl-title">Pelajar SMK — Rekayasa Perangkat Lunak</div>
+        <div class="tl-sub">Aktif belajar & mengembangkan skill</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ─── SKILLS ─── -->
+<section id="skills">
+  <h2 class="section-title">Tech Stack</h2>
+  <div class="skills-grid">
+
+    <div class="skill-group reveal">
+      <div class="skill-group-icon">🖥️</div>
+      <div class="skill-group-title">Desktop Development</div>
+      <div class="skill-tags">
+        <span class="skill-tag">C#</span>
+        <span class="skill-tag">WinForms</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal" style="transition-delay:0.1s">
+      <div class="skill-group-icon">🗄️</div>
+      <div class="skill-group-title">Database</div>
+      <div class="skill-tags">
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">SQL Server</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal" style="transition-delay:0.2s">
+      <div class="skill-group-icon">🌐</div>
+      <div class="skill-group-title">Web</div>
+      <div class="skill-tags">
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">ReactJS</span>
+        <span class="skill-tag">Laravel</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal" style="transition-delay:0.3s">
+      <div class="skill-group-icon">🛠️</div>
+      <div class="skill-group-title">Tools & Other</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">VS Code</span>
+        <span class="skill-tag">Visual Studio</span>
+        <span class="skill-tag">SQL Server Management Studio</span>
+        <span class="skill-tag">Figma</span>
+      </div>
+    </div>
+
+    <div class="skill-group reveal" style="transition-delay:0.4s">
+      <div class="skill-group-icon">✨</div>
+      <div class="skill-group-title">Soft Skills</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Problem Solving</span>
+        <span class="skill-tag">Team Work</span>
+        <span class="skill-tag">Time Management</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── CERTIFICATIONS ─── -->
+<section id="certs">
+  <h2 class="section-title">Certificates & Achievements</h2>
+  <div class="cert-grid">
+
+    <!-- LKS -->
+    <div class="cert-card reveal" onclick="openModal('lks')">
+       <div class="cert-thumb">
+    <img src="sertifikat_lks.jpeg" alt="Sertifikat LKS">
+    <div class="cert-overlay">
+      <span>🏆 Klik untuk preview</span>
+    </div>
+  </div>
+      <div class="cert-body">
+        <div class="cert-tag">LKS 2026</div>
+        <div class="cert-title">LKS Tingkat Kota Malang<br>IT Software Solution for Business</div>
+        <div class="cert-issuer">Dinas Pendidikan Kota Malang</div>
+        <div class="cert-year">2026</div>
+      </div>
+    </div>
+
+    <!-- BOOTCAMP -->
+    <div class="cert-card reveal" style="transition-delay:0.1s" onclick="openModal('bootcamp')">
+      <div class="cert-thumb">
+    <img src="bootcamp_ubig.jpeg" alt="Bootcamp UBIG">
+    <div class="cert-overlay">
+      <span>🎓 Klik untuk preview</span>
+    </div>
+    </div>
+      <div class="cert-body">
+        <div class="cert-tag">Bootcamp 2026</div>
+        <div class="cert-title">Bootcamp LKS SMK</div>
+        <div class="cert-issuer">PT Universal Big Data (UBIG)</div>
+        <div class="cert-year">2026</div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ─── MODAL ─── -->
+<div class="modal-overlay" id="modal" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    <div id="modal-content" style="clear:both;padding-top:0.5rem;"></div>
+  </div>
+</div>
+
+<hr class="divider" />
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="contact-inner">
+    <h2 class="section-title" style="display:block;text-align:center">Let's Connect</h2>
+    <p class="contact-desc">
+      Tertarik untuk kolaborasi, diskusi project, atau sekadar ngobrol?
+      Jangan ragu untuk reach out!
+    </p>
+    <div class="contact-cards">
+      <a href="mailto:fat20zahra08@gmail.com" class="contact-card">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        fat20zahra08@gmail.com
+      </a>
+      <a href="https://github.com/Azzaww" target="_blank" class="contact-card">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.73.083-.73 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="https://instagram.com/ffmhazzhr" target="_blank" class="contact-card">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h10zm-5 3.8A5.2 5.2 0 1 0 17.2 13 5.207 5.207 0 0 0 12 7.8zm0 2A3.2 3.2 0 1 1 8.8 13 3.204 3.204 0 0 1 12 9.8zm4.8-.9a1.2 1.2 0 1 0-1.2-1.2 1.2 1.2 0 0 0 1.2 1.2z"/>
+        </svg>
+        @ffmhazzhr
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <span>Fatimah Az Zahra</span>
+  <span>Pelajar SMK Rekayasa Perangkat Lunak · 2026</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
